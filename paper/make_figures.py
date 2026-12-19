@@ -1,4 +1,4 @@
-"""Figures for the IEEE paper, built only from saved Restart 9 results (no refitting)."""
+"""Figures for the IEEE paper, built only from saved results of step 09 (no refitting)."""
 from pathlib import Path
 
 import matplotlib
@@ -9,7 +9,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-RES = ROOT / "restart9_0/results"
+RES = ROOT / "research_steps/09_situational_factors_nyc_to_chicago/results"
 OUT = Path(__file__).resolve().parent / "figures"
 OUT.mkdir(exist_ok=True)
 BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"

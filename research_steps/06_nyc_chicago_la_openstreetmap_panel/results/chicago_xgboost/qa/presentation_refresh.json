@@ -1,0 +1,6 @@
+{
+  "statistics_models_predictions_unchanged": true,
+  "current_pipeline_sha256": "357a30f452391af3c6d0c582f6bd8e62010d3ddc098915a39ab0fe25d6fc4468",
+  "training_pipeline_sha256": "24880de965420cf0800a94b8fe7556f4ab509f0b822f5842ff88944744609562",
+  "changes": "Stepwise precision-recall curves consistent with AP; selected model settings included in HTML."
+}
