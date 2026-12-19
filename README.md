@@ -10,17 +10,20 @@ be traced back to the step that produced it.
 
 ## Where to start
 
-1. **[paper/](paper/)**: the current IEEE-format draft (`atm_crime_ieee.tex`) and the
+1. **[SUMMARY.md](SUMMARY.md)**: the whole study explained in one page, with links
+   to a short summary of each step (`SUMMARY.md` in every step folder).
+2. **[paper/](paper/)**: the current IEEE-format draft (`atm_crime_ieee.tex`) and the
    script that draws its figures from saved results.
-2. **[research_steps/09_situational_factors_nyc_to_chicago/README.md](research_steps/09_situational_factors_nyc_to_chicago/README.md)**:
+3. **[research_steps/09_situational_factors_nyc_to_chicago/README.md](research_steps/09_situational_factors_nyc_to_chicago/README.md)**:
    the most recent analysis, on which the paper is based.
-3. The table under [The nine steps](#the-nine-steps), for how the study got there.
+4. The table under [The nine steps](#the-nine-steps), for how the study got there.
 
 ## Folder layout
 
 ```
 .
 ├── README.md                 this guide
+├── SUMMARY.md                overall summary of the study, linking each step's summary
 ├── paper/                    IEEE paper draft, figure script, figures, original template
 ├── research_steps/           the nine steps, in order (details below)
 │   ├── 01_first_build_nyc_buffalo_rochester/
@@ -51,7 +54,8 @@ Most steps use the same layout:
 | `scripts/` | Code that downloads, builds, models and validates, in the order given by the step's `README.md` or `reports/reproduce.md` |
 | `results/` | Model outputs, metrics, figures and their write-ups |
 | `reports/` | Execution reports, validation output, maps and reproduction instructions |
-| `Research_Update_for_Professor*.md` | Short progress notes written at the time (steps 02–04) |
+| `SUMMARY.md` | Short summary of what the step did, what it found and what came next |
+| `progress_note*.md` | Longer progress notes written at the time (steps 02–04) |
 
 Files named `*manifest*.csv`, `*.sha256` or `validation.json` record SHA-256
 fingerprints of inputs and outputs, so anyone can confirm a file is unchanged
@@ -76,8 +80,9 @@ outcome throughout is whether at least one robbery or burglary was recorded with
 | **08** ATM-specific attributes (bank deposits) | New York City, Chicago, Los Angeles (ATM-coded crime: NYC and Chicago only) | 2023–2025 | Tested eight attributes of the ATM site itself (standalone, drive-through, open 24/7, deposits of a bank branch within 50 m, …). Added a second outcome: crimes the police coded as happening *at an ATM*. | Branch deposits: AP gain +0.038 (95% interval +0.009 to +0.069) for ATM-coded crime. Also checked on 2023 data. |
 | **09** situational factors, NYC → Chicago | New York City, Chicago, Los Angeles | 2024–2025 | Trained on New York City, tested on Chicago and Los Angeles. Added lighting (311 street-light complaints), bars, liquor stores, late-night places, police stations, highways, branch hours and ATM age. Ran logistic regression, LightGBM and XGBoost. Later additions: environment-only models, population and housing density, public transport, and Chicago-trained vs NYC-trained comparison. | Chicago 2025 (212 ATMs): AP 0.764 (prior crime) vs 0.712 / 0.731 (adding the new factors; logistic / LightGBM). Ranked 2025 risk lists per city in `results/ranked_2025/`. |
 
-Each step's own `README.md` (for step 01, `PROGRESS_SUMMARY.md`; for step 08,
-`attribute_search/README.md`) gives its full method, results and reproduction
+Each step's `SUMMARY.md` explains what was done in plain terms. Its own
+`README.md` (for step 01, `PROGRESS_SUMMARY.md`; for step 08,
+`attribute_search/README.md`) gives the full method, results and reproduction
 steps.
 
 ### How the steps build on each other

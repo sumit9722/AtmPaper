@@ -4,7 +4,7 @@
 
 **Phases 1–5 are computationally complete and automated validation passed.** The annual panel contains 1,201 site-years in 2024 and 1,241 in 2025. Phase 3 joins eight fixed housing-context measures to both years. Phase 4 trains on 2024 and tests on 2025; neither housing model met the prespecified pooled improvement criterion. Phase 5 completes matched cross-city transfer comparisons over 20 seeds and finds mixed benefits. Independent scientific review remains pending, and both outcome years were inspected in earlier work.
 
-Read the [bullet-point report for the professor](Research_Update_for_Professor.md), [Phase 3 results](results/phase3/docs/execution.md), [Phase 4 results](results/phase4/docs/03_results.md) and [Phase 5 results](results/phase5/docs/03_results.md). Detailed methods, artifacts and reproduction instructions accompany Phases 4 and 5.
+Read the [bullet-point progress note](progress_note.md), [Phase 3 results](results/phase3/docs/execution.md), [Phase 4 results](results/phase4/docs/03_results.md) and [Phase 5 results](results/phase5/docs/03_results.md). Detailed methods, artifacts and reproduction instructions accompany Phases 4 and 5.
 
 ## Data and methods
 

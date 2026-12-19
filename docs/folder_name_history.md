@@ -24,6 +24,7 @@ new folder in its place.
 | `IEEE_template_original.tex` | `paper/ieee_template_original.tex` |
 | `phase_1_2_package.zip` (not in git, >100 MB) | `research_steps/01_first_build_nyc_buffalo_rochester/phase_1_2_package.zip` |
 
-Within the steps, "Phase 1" to "Phase 5" mean: 1 study definition, 2 ATM and crime
+Older files and folder names inside the steps (for example `results/phase4/`)
+number the parts of each step. "Phase 1" to "Phase 5" mean: 1 study definition, 2 ATM and crime
 data panel, 3 environmental features, 4 prediction models, 5 city-transfer
 experiments.

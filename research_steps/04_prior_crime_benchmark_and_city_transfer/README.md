@@ -2,7 +2,7 @@
 
 **Phases 1–5 are computationally complete; automated validation passed.** The primary exploratory improvement criterion passed.
 
-[Revised research update for the professor](Research_Update_for_Professor_v2.md) frames the simple nearby-crime predictor as a benchmark for an initial geographic transferability check. The [original update](Research_Update_for_Professor.md) is retained.
+[Revised progress note](progress_note_revised.md) frames the simple nearby-crime predictor as a benchmark for an initial geographic transferability check. The [original note](progress_note.md) is retained.
 
 The strongest recurring additional predictor is **prior-year robbery/burglary within 50 m**, transformed as `log1p(count)` and filtered to reports available before the prediction year. It was selected in all five spatial outer folds and 7 of eight Phase 4 fits overall. Selection compared 28 background/one-additional-variable choices using only 2024 training data.
 

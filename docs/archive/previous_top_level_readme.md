@@ -16,7 +16,7 @@ The preserved [Restart 5.0](restart5_0/README.md) completes phases 1–2 for the
 
 The preserved [Restart 4.0](restart_4_0/README.md) is computationally complete and validated through Phase 5. Training-only selection identifies prior-year nearby crime as the strongest additional predictor; primary 2025 average precision improves from 0.7195 to 0.8254, with a paired spatial 95% interval of +0.0652 to +0.1336 for the gain. Corrected Phase 5 inference is complete: 9 of 54 transfer comparisons meet the declared support rule after Holm adjustment. The [Phase 5 report](restart_4_0/results/phase5/docs/03_results.md) includes every comparison. These findings remain exploratory; independent scientific review is pending.
 
-The preserved [2024–2025 housing-context restart](restart_3_0/README.md) is computationally complete through Phase 5. Its [bullet-point professor report](restart_3_0/Research_Update_for_Professor.md) presents the earlier results and remaining research-review gates. The earlier releases below remain preserved.
+The preserved [2024–2025 housing-context restart](restart_3_0/README.md) is computationally complete through Phase 5. Its [bullet-point progress note](restart_3_0/progress_note.md) presents the earlier results and remaining research-review gates. The earlier releases below remain preserved.
 
 Phase 3 environmental-feature results are available separately in [results/phase3](results/phase3/README.md), including the work completed, methods, results, quality checks and reproduction instructions. Computational validation is complete; the phase 2 research review gates still apply.
 

@@ -66,7 +66,7 @@ def main():
     write(p4/'data/feature_leaderboard.csv',feature_summary)
     text='# Restart 4.0 — complete through Phase 5\n\n'
     text+='**Phases 1–5 are computationally complete; automated validation passed.** The primary exploratory improvement criterion passed.\n\n'
-    text+='[Research update for the professor](Research_Update_for_Professor.md) presents the study, findings and limitations without internal project terminology.\n\n'
+    text+='[Progress note](progress_note.md) presents the study, findings and limitations without internal project terminology.\n\n'
     text+=f"The strongest recurring additional predictor is **prior-year robbery/burglary within 50 m**, transformed as `log1p(count)` and filtered to reports available before the prediction year. It was selected in all five spatial outer folds and {counts.get('log1p_prior_crime_50m',0)} of eight Phase 4 fits overall. Selection compared 28 background/one-additional-variable choices using only 2024 training data.\n\n"
     text+=table(pooled,['model','average_precision','roc_auc','brier_score','top_decile_precision','top_decile_recall'])+'\n'
     text+=f"The primary M1−M0 AP gain is **{primary['ap_difference']:+.4f}**, with paired spatial 95% interval **[{primary['ci_low']:+.4f}, {primary['ci_high']:+.4f}]**. The evaluation contains 1,241 2025 ATM sites and 674 positive sites; no-skill prevalence is 0.5431. M0 is background-only logistic; M1 adds a training-selected variable with regularization; M2 uses shallow trees with the same selected predictors.\n\n"
